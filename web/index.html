@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interaction Kit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="panel" class="panel" aria-hidden="true">
+    <header class="panel-header">
+      <span id="panel-icon" class="panel-icon" aria-hidden="true"></span>
+      <div class="panel-heading">
+        <h1 id="panel-name" class="panel-name">Interaction point</h1>
+        <p class="panel-kicker">Interaction Kit</p>
+      </div>
+      <button type="button" id="btn-close-x" class="icon-button" aria-label="Close panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </header>
+
+    <p id="panel-description" class="panel-description">Description text goes here.</p>
+
+    <div class="panel-actions">
+      <button type="button" id="btn-confirm" class="btn btn-primary">Confirm interaction</button>
+      <button type="button" id="btn-close" class="btn btn-secondary">Close</button>
+    </div>
+
+    <p class="panel-footer">Press <kbd>ESC</kbd> to close</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Env files (this resource does not use any, kept as a safety net)
+.env
+.env.*
+
+# Logs
+*.log
